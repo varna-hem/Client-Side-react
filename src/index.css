@@ -35,7 +35,7 @@
 h2 {
   text-align: center;
   margin-bottom: 0.25rem;
-  color: #333;
+  color:#E19F65;
 }
 
 .tagline {
@@ -59,14 +59,14 @@ input[type="password"] {
 
 input:focus {
   outline: none;
-  border-color: #d6336c;
+  border-color: #ae9ea4;
 }
 
 /* Button */
 button {
   width: 100%;
   padding: 0.75rem;
-  background-color: #d6336c;
+  background-color: #72555f;
   color: #fff;
   border: none;
   border-radius: 6px;
@@ -77,7 +77,7 @@ button {
 }
 
 button:hover {
-  background-color: #c0255a;
+  background-color: #8d707a;
 }
 
 /* Footer Link */
@@ -87,13 +87,13 @@ button:hover {
 }
 
 .footer a {
-  color: #5a189a;
+  color: #a89db4;
   text-decoration: none;
   font-size: 14px;
 }
 
 .footer a:hover {
-  text-decoration: underline;
+  text-decoration:none;
 }
 
 /* Responsive Padding */
@@ -151,13 +151,13 @@ button:hover {
 
 .forgot-form input:focus {
   outline: none;
-  border-color: #d6336c;
+  border-color: #998e92;
 }
 
 .forgot-form button {
   width: 100%;
   padding: 0.75rem;
-  background-color: #d6336c;
+  background-color: #c5adb6;
   color: white;
   border: none;
   border-radius: 6px;
@@ -168,7 +168,7 @@ button:hover {
 }
 
 .forgot-form button:hover {
-  background-color: #c0255a;
+  background-color: #745962;
 }
 
 .back-link {
@@ -177,7 +177,7 @@ button:hover {
 }
 
 .back-link a {
-  color: #5a189a;
+  color: #796f84;
   text-decoration: none;
   font-size: 14px;
 }
